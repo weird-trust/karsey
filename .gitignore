@@ -48,3 +48,34 @@ Icon
 # ---------------
 
 /site/config/.license
+
+cat >> .gitignore << 'EOF'
+
+# Composer-managed (kommen via composer install zurück)
+# -----------------------------------------------------
+/kirby
+/vendor
+/site/plugins/merx
+
+# Secrets / lokale Config (NIEMALS committen)
+# -------------------------------------------
+/site/config/config.*.php
+.env
+.env.*
+
+# DDEV (lokale Eigenheiten & DB-Snapshots)
+# ----------------------------------------
+/.ddev/.dbimageextra.yml
+/.ddev/db_snapshots
+/.ddev/.global_commands
+/.ddev/import.yaml
+/.ddev/import-db
+/.ddev/.homeadditions
+
+# Build (falls später Vite o.ä.)
+# ------------------------------
+/node_modules
+/assets/dist
+EOF
+echo "--- ergänzt, hier das Ergebnis: ---"
+cat .gitignore</parameter>
