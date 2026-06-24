@@ -1,0 +1,10 @@
+{
+  "name": "karsey",
+  "private": true,
+  "scripts": {
+    "dev": "browser-sync start --no-server --files 'assets/css/**/*.css' --files 'assets/js/**/*.js' --files 'site/templates/**/*.php' --files 'site/snippets/**/*.php' --port 3000 --no-open"
+  },
+  "devDependencies": {
+    "browser-sync": "^3"
+  }
+}

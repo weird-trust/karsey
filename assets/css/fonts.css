@@ -1,0 +1,107 @@
+/* ─── ABC Otto (Serif Display) ─────────────────────────────────────────────
+   Trial-Lizenz nur für lokale Entwicklung.
+   Vor Live-Gang: Web-Lizenz bei Dinamo besorgen und Dateien ggf. in woff2
+   konvertieren (kleinere Dateigrößen).
+   ─────────────────────────────────────────────────────────────────────────── */
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-Light-Trial.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-LightItalic-Trial.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-Regular-Trial.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-RegularItalic-Trial.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-Medium-Trial.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-MediumItalic-Trial.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-Bold-Trial.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Otto';
+  src: url('../fonts/ABCOtto-BoldItalic-Trial.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* ─── Arial Narrow (Condensed Body) ────────────────────────────────────────
+   Eingebettet damit das enge Layout auch auf Nicht-Windows-Systemen stimmt.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('../fonts/Arial Narrow.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('../fonts/Arial Narrow Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('../fonts/Arial Narrow Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('../fonts/Arial Narrow Bold Italic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+

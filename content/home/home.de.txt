@@ -2,4 +2,20 @@ Title: Home
 
 ----
 
+Headline: Rebellisch. Unfiltriert. Ungezähmt.
+
+----
+
+Subline: Weiberg & Winemaking. Vom Stock ins Fass
+
+----
+
+Stage-image: - file://e4u1v902fi8a0cjh
+
+----
+
 Uuid: ap3tkgm3rnmfytto
+
+----
+
+Image: 

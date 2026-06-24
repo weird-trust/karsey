@@ -1,0 +1,26 @@
+title: Home
+
+columns:
+  main:
+    width: 2/3
+    sections:
+      stage:
+        type: fields
+        label: stage
+        fields:
+          headline:
+            type: text
+            label: headline
+          subline:
+            type: text
+            label: subline
+          stage_image:
+            type: files
+            label: image
+            max: 1
+  sidebar:
+    width: 1/3
+    sections:
+      files:
+        type: files
+        label: Dateien

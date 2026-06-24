@@ -49,8 +49,6 @@ Icon
 
 /site/config/.license
 
-cat >> .gitignore << 'EOF'
-
 # Composer-managed (kommen via composer install zurück)
 # -----------------------------------------------------
 /kirby
@@ -75,7 +73,4 @@ cat >> .gitignore << 'EOF'
 # Build (falls später Vite o.ä.)
 # ------------------------------
 /node_modules
-/assets/dist
-EOF
-echo "--- ergänzt, hier das Ergebnis: ---"
-cat .gitignore</parameter>
+/assets/dist</parameter>

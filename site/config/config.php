@@ -10,4 +10,6 @@ return [
         'ordersPage' => 'orders',
         'production' => false,
     ],
+
+    'debug' => true,
 ];
