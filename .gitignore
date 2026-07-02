@@ -61,6 +61,13 @@ Icon
 .env
 .env.*
 
+# TLS Dev-Zertifikate & Private Keys (mkcert etc.) — NIEMALS committen
+# --------------------------------------------------------------------
+*.pem
+*.key
+localhost-key.pem
+localhost.pem
+
 # DDEV (lokale Eigenheiten & DB-Snapshots)
 # ----------------------------------------
 /.ddev/.dbimageextra.yml
