@@ -1,0 +1,25 @@
+Title: Pure Silvaner
+
+----
+
+Price: 18
+
+----
+
+Weintyp: weisswein
+
+----
+
+Jahrgang: 2021
+
+----
+
+Low-intervention: true
+
+----
+
+Wine-image: - file://i13aycnakofpsims
+
+----
+
+Uuid: ssqyeckahu9xjeab

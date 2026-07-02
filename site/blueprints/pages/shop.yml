@@ -1,0 +1,109 @@
+title: Shop
+
+tabs:
+  stage:
+    label: Stage
+    icon: image
+    sections:
+      stage:
+        type: fields
+        fields:
+          headline:
+            type: text
+            label: Headline
+          subline:
+            type: textarea
+            label: Subline
+          stage_image:
+            type: files
+            label: Bild
+            max: 1
+
+  rebpacht:
+    label: Rebpacht
+    icon: cart
+    sections:
+      rebpacht_intro:
+        type: fields
+        fields:
+          rebpacht_headline:
+            type: textarea
+            label: Headline
+          rebpacht_subline:
+            type: textarea
+            label: Subline
+
+  faq:
+    label: FAQ
+    icon: help
+    sections:
+      faq:
+        type: fields
+        fields:
+          faq_headline:
+            type: text
+            label: Headline
+          faq_subline:
+            type: text
+            label: Subline
+          faq_items:
+            type: structure
+            label: Fragen
+            fields:
+              question:
+                type: text
+                label: Frage
+              answer:
+                type: textarea
+                label: Antwort
+
+  testimonials:
+    label: Testimonials
+    icon: quote
+    sections:
+      testimonials:
+        type: fields
+        fields:
+          testimonials_headline:
+            type: text
+            label: Headline
+          testimonials_subline:
+            type: text
+            label: Subline
+          testimonials_items:
+            type: structure
+            label: Stimmen
+            fields:
+              quote:
+                type: textarea
+                label: Zitat
+              author:
+                type: text
+                label: Name
+              author_meta:
+                type: text
+                label: Zusatz (z.B. Stammkunde seit 2022 · Nürnberg)
+
+  weine:
+    label: Weine
+    icon: box
+    sections:
+      weine:
+        type: pages
+        label: Weine & Produkte
+        templates:
+          - wine
+          - set
+          - rebpacht
+        create:
+          - wine
+          - set
+          - rebpacht
+
+  dateien:
+    label: Dateien
+    icon: attachment
+    sections:
+      files:
+        type: files
+        label: Dateien

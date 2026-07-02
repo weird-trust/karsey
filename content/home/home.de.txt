@@ -6,11 +6,31 @@ Headline: Rebellisch. Unfiltriert. Ungezähmt.
 
 ----
 
-Subline: Weiberg & Winemaking. Vom Stock ins Fass
+Subline: Weinberg & Winemaking. Vom Stock ins Fass
 
 ----
 
 Stage-image: - file://e4u1v902fi8a0cjh
+
+----
+
+Teaser-headline: 
+
+----
+
+Teaser-contrasts: 
+
+----
+
+Teaser-label: 
+
+----
+
+Teaser-link: 
+
+----
+
+Txt-image: 
 
 ----
 

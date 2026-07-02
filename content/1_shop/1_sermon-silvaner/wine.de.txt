@@ -1,0 +1,100 @@
+Title: Sermon Silvaner
+
+----
+
+Price: 25
+
+----
+
+Weintyp: weisswein
+
+----
+
+Rebsorte: domina
+
+----
+
+Jahrgang: 2020
+
+----
+
+Jahrgang-label: 
+
+----
+
+Natural-wine: false
+
+----
+
+Low-intervention: false
+
+----
+
+Groesse: 0.75l
+
+----
+
+Alkohol: 11,5%
+
+----
+
+Restzucker: 0,1g/L
+
+----
+
+Saeure: 5,7g/L
+
+----
+
+Maische: 6 Wochen
+
+----
+
+Ausbau: Barrique
+
+----
+
+Verschluss: Wachsiegel
+
+----
+
+Intro: Nach alter Zisterzienser-Klosterwinzertradition aus dem Steigerwald. Sechs Wochen Maischestandzeit, Endvergärung im Barrique — weil ein Silvaner Zeit verdient. Unfiltriert, ungeschönt. Kein Kompromiss.
+
+----
+
+Zum-wein: Unser Silvaner nach traditioneller Zisterzienser Klosterwinzertradition — ihr höchste Qualitätsstufe trägt den Namen Sermon. Sechs Wochen Maischestandzeit zahlen sich in Struktur, Tiefe und einem langen Abgang aus. Ausschließlich im Barrique endvergoren. Unfiltriert, ungeschönt — der Silvaner, wie ihn der Steigerwald ergibt. Mit allem, was dazugehört.
+
+----
+
+Koerper: 3
+
+----
+
+Tastes-like: wassermelone, kirsche
+
+----
+
+Tasting-notes: Bernsteinfarben, leicht trüb. In der Nase: reife Birne, etwas Wachs, ein Hauch oxidative Würze. Am Gaumen strukturiert, mit lebhafter Säure und einem langen, mineral-getragenen Abgang.
+
+----
+
+Trinktemperatur: 12 – 14 °C
+
+----
+
+Speisebegleitung: Der Sermon Silvaner hat genug Struktur für kräftigere Gerichte — aber auch die Finesse für zurückhaltende Küche. Er sucht sich seinen Platz.
+
+----
+
+Jahrgang-text:
+
+2021 war ein herausfordernder Jahrgang — viel Regen im Frühjahr, ein heißer August. Die Trauben, die es bis zur Lese geschafft haben, hatten das Zeug zu etwas Besonderem.
+Pia hat diesen Jahrgang in Handarbeit durchgetragen — jede Woche Weinberg, jede Entscheidung manuell. Es hat sich gelohnt.
+
+----
+
+Wine-image: - file://a3dhup1jbcwjitu2
+
+----
+
+Uuid: ifs6fjnfzt4bwd98

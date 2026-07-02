@@ -2,29 +2,36 @@
   <div class="site-footer__inner">
 
     <div class="site-footer__col">
-      <h3>Versand</h3>
-      <p>Wir versenden nach Deutschland, Österreich und in die Schweiz. Lieferung in 2–4 Werktagen.</p>
+      <h3>Versand deutschlandweit</h3>
+      <p>Sicher verpackt, kühl verschickt.</p>
     </div>
 
     <div class="site-footer__col">
       <h3>Selbstabholung</h3>
-      <p>Abholen ist möglich – einfach kurz Bescheid geben, wir finden einen Termin.</p>
+      <p>Im Steigerwald abholen —<br>persönlich, mit Voranmeldung.<br>Manchmal gibts eine Kostprobe dazu. ;)</p>
     </div>
 
     <div class="site-footer__col">
       <h3>Fragen?</h3>
-      <p>Wir helfen gerne weiter.<br>
-        <a href="mailto:hallo@karsey.de">hallo@karsey.de</a>
-      </p>
+      <p>Direkt an Pia oder Cris – kein Ticketsystem, kein Bot</p>
+      <a class="site-footer__email" href="mailto:hallo@karsey-winemaking.de">hallo@karsey-winemaking.de</a>
     </div>
 
   </div>
 
-  <div class="site-footer__legal">
-    <a href="#">Impressum</a>
-    <a href="#">Datenschutz</a>
-    <a href="#">AGB</a>
-    <a href="#">Widerruf</a>
+  <div class="site-footer__bottom">
+    <div class="site-footer__bottom-left">
+      <a href="<?= $site->url() ?>">
+        <img src="<?= url('assets/svg/logo.svg') ?>" alt="<?= $site->title()->html() ?>" height="40">
+      </a>
+      <p>© <?= $site->title()->html() ?>, <?= date('Y') ?></p>
+    </div>
+    <nav class="site-footer__legal">
+      <a href="#">Impressum</a>
+      <a href="#">Datenschutz</a>
+      <a href="#">AGB</a>
+      <a href="#">Widerruf</a>
+    </nav>
   </div>
 </footer>
 

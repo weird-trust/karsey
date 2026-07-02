@@ -1,0 +1,137 @@
+title: Wine
+
+tabs:
+  produkt:
+    label: Produkt
+    icon: cart
+    columns:
+      main:
+        width: 2/3
+        sections:
+          wine:
+            type: fields
+            label: Wein
+            fields:
+              price:
+                extends: fields/price
+              weintyp:
+                type: select
+                label: Weintyp
+                options:
+                  weisswein: Weißwein
+                  rotwein: Rotwein
+                  orange: Orange Wine
+                  petnat: PetNat
+              rebsorte:
+                type: select
+                label: Rebsorte
+                options:
+                  domina: Domina
+                  silvaner: Silvaner
+                  riesling: Riesling
+                  mueller-thurgau: Müller-Thurgau
+                  gruenfraenkisch: Grünfränkisch
+                  regent: Regent
+                  bacchus: Bacchus
+                  muscaris: Muscaris
+                  piet-cuvee: Piet-Cuvée
+              jahrgang:
+                type: number
+                label: Jahrgang
+              jahrgang_label:
+                type: text
+                label: Jahrgang-Bezeichnung (z.B. Jahrgangsblend)
+              natural_wine:
+                type: toggle
+                label: Natural Wine Badge
+              low_intervention:
+                type: toggle
+                label: Low Intervention Badge
+      sidebar:
+        width: 1/3
+        sections:
+          wine_image:
+            type: files
+            label: Produktbild
+            max: 1
+
+  eckdaten:
+    label: Eckdaten
+    icon: settings
+    sections:
+      eckdaten:
+        type: fields
+        fields:
+          groesse:
+            type: text
+            label: Füllmenge (z.B. 0.75l)
+          alkohol:
+            type: text
+            label: Alkohol (z.B. 11,5%)
+          restzucker:
+            type: text
+            label: Restzucker (z.B. 0,1g/L)
+          saeure:
+            type: text
+            label: Säure (z.B. 5,7g/L)
+          maische:
+            type: text
+            label: Maischestandzeit (z.B. 6 Wochen)
+          ausbau:
+            type: text
+            label: Ausbau (z.B. Barrique)
+          verschluss:
+            type: text
+            label: Verschluss (z.B. Wachssiegel)
+
+  beschreibung:
+    label: Beschreibung
+    icon: text
+    sections:
+      beschreibung:
+        type: fields
+        fields:
+          intro:
+            type: textarea
+            label: Intro (fett)
+          zum_wein:
+            type: textarea
+            label: Zum Wein
+          koerper:
+            type: number
+            label: Körper (Light–Full, 1–6)
+            min: 1
+            max: 6
+            step: 1
+          tastes_like:
+            type: multiselect
+            label: Tastes Like
+            options:
+              apfel: Apfel
+              birne: Birne
+              kirsche: Kirsche
+              zitrone: Zitrone
+              wassermelone: Wassermelone
+              pfirsich: Pfirsich
+              beere: Beere
+              honig: Honig
+          tasting_notes:
+            type: textarea
+            label: Tasting Notes
+          trinktemperatur:
+            type: text
+            label: Trinktemperatur (z.B. 12 – 14 °C)
+          speisebegleitung:
+            type: textarea
+            label: Speisebegleitung
+          jahrgang_text:
+            type: textarea
+            label: Jahrgang (Fließtext)
+
+  dateien:
+    label: Dateien
+    icon: attachment
+    sections:
+      files:
+        type: files
+        label: Dateien

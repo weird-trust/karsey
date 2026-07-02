@@ -1,0 +1,140 @@
+Title: Winemaking
+
+----
+
+Intro-headline: Wer sind Pia und Cris?
+
+----
+
+Intro-text: KarSey Winemaking ist für sie kein klassisches Weingut, sondern ein Lebensprojekt – eine Zukunft, die sie mit Leidenschaft und Entschlossenheit gestalten, inmitten der idyllischen Natur des Steigerwaldes.
+
+----
+
+Hero-images:
+
+- file://hwtlu55jsmgstao1
+- file://f31wzywqy1iumuzz
+
+----
+
+Pia-name: Pia
+
+----
+
+Pia-role: Gartenbauingenieurin
+
+----
+
+Pia-image: 
+
+----
+
+Pia-color: green
+
+----
+
+Pia-description:
+
+Pia — Gartenbauingenieurin (ebenfalls Geisenheim). Die Weinbergseite. Pflanzenkunde, Bodengesundheit, Biodynamik — das fällt in ihr Feld.
+
+Steht für das, was im Weinberg passiert, bevor überhaupt eine Traube in den Keller kommt.
+
+----
+
+Pia-ausbildung: Gartenbauingenieurin, Hochschule Geisenheim
+
+----
+
+Pia-heimat: Mittelfranken — Bierregion, nicht Weinregion. Macht sie umso überzeugter.
+
+----
+
+Pia-schwerpunkt: Bodengesundheit, Biodiversität, biologische Bewirtschaftung
+
+----
+
+Pia-process-title: Ihr Prozess im Weinberg
+
+----
+
+Pia-process:
+
+Austrieb beobachten, Boden pflegen
+Laubarbeit vollständig per Hand
+Lese-Zeitpunkt bestimmen
+Jede Traube handverlesen
+
+----
+
+Cris-name: Cris
+
+----
+
+Cris-role: Weinbauingenieur
+
+----
+
+Cris-image: 
+
+----
+
+Cris-color: pink
+
+----
+
+Cris-description:
+
+Cris — Weinbauingenieur (Hochschule Geisenheim). Die Kellerseite. Wahrscheinlich derjenige, der die Vergärung, die Fässer und die Maischeprozesse verantwortet.
+
+Steht für das handwerkliche Know-how im Ausbau.
+
+----
+
+Cris-ausbildung: Weinbauingenieur, Hochschule Geisenheim
+
+----
+
+Cris-heimat: Ebenfalls Mittelfranken — zwei Franken, ein Steigerwald.
+
+----
+
+Cris-schwerpunkt: Spontanvergärung, Maischekontakt, Ausbau ohne Zusätze
+
+----
+
+Cris-process-title: Sein Prozess im Keller
+
+----
+
+Cris-process:
+
+Maische ansetzen, Temperatur beobachten
+Spontanvergärung abwarten
+Korbpresse — langsam, sanft
+Fass — bis der Wein fertig ist
+
+----
+
+Slideshow-headline: Vom Weinberg ins Fass
+
+----
+
+Slideshow-images:
+
+- file://hwtlu55jsmgstao1
+- file://f31wzywqy1iumuzz
+
+----
+
+Featured-headline: Weine von Pia & Cris
+
+----
+
+Featured-wines:
+
+- page://ifs6fjnfzt4bwd98
+- page://ssqyeckahu9xjeab
+
+----
+
+Uuid: winemakingpage1

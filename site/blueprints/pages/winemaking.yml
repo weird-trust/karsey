@@ -1,0 +1,143 @@
+title: Winemaking
+
+tabs:
+  intro:
+    label: Intro
+    icon: text
+    sections:
+      intro:
+        type: fields
+        fields:
+          intro_headline:
+            type: text
+            label: Headline
+          intro_text:
+            type: textarea
+            label: Text
+          hero_images:
+            type: files
+            label: Bilder (2)
+            max: 2
+
+  pia:
+    label: Pia
+    icon: user
+    sections:
+      pia:
+        type: fields
+        fields:
+          pia_name:
+            type: text
+            label: Name
+          pia_role:
+            type: text
+            label: Rolle
+          pia_image:
+            type: files
+            label: Portrait
+            max: 1
+          pia_color:
+            type: select
+            label: Panel-Farbe
+            default: green
+            options:
+              green: Grün
+              pink: Pink
+          pia_description:
+            type: textarea
+            label: Beschreibung
+          pia_ausbildung:
+            type: text
+            label: Ausbildung
+          pia_heimat:
+            type: text
+            label: Heimat
+          pia_schwerpunkt:
+            type: text
+            label: Schwerpunkt
+          pia_process_title:
+            type: text
+            label: Prozess-Titel
+          pia_process:
+            type: textarea
+            label: Prozess-Schritte (ein Schritt pro Zeile)
+
+  cris:
+    label: Cris
+    icon: user
+    sections:
+      cris:
+        type: fields
+        fields:
+          cris_name:
+            type: text
+            label: Name
+          cris_role:
+            type: text
+            label: Rolle
+          cris_image:
+            type: files
+            label: Portrait
+            max: 1
+          cris_color:
+            type: select
+            label: Panel-Farbe
+            default: pink
+            options:
+              green: Grün
+              pink: Pink
+          cris_description:
+            type: textarea
+            label: Beschreibung
+          cris_ausbildung:
+            type: text
+            label: Ausbildung
+          cris_heimat:
+            type: text
+            label: Heimat
+          cris_schwerpunkt:
+            type: text
+            label: Schwerpunkt
+          cris_process_title:
+            type: text
+            label: Prozess-Titel
+          cris_process:
+            type: textarea
+            label: Prozess-Schritte (ein Schritt pro Zeile)
+
+  slideshow:
+    label: Slideshow
+    icon: image
+    sections:
+      slideshow:
+        type: fields
+        fields:
+          slideshow_headline:
+            type: text
+            label: Headline
+          slideshow_images:
+            type: files
+            label: Bilder
+
+  featured:
+    label: Featured Weine
+    icon: cart
+    sections:
+      featured:
+        type: fields
+        fields:
+          featured_headline:
+            type: text
+            label: Headline
+          featured_wines:
+            type: pages
+            label: Weine
+            query: page("shop").children.listed.filterBy("intendedTemplate", "wine")
+
+  dateien:
+    label: Dateien
+    icon: attachment
+    sections:
+      files:
+        type: files
+        label: Dateien

@@ -1,0 +1,45 @@
+title: Set
+
+columns:
+  main:
+    width: 2/3
+    sections:
+      set:
+        type: fields
+        label: Set
+        fields:
+          price:
+            extends: fields/price
+          set_headline:
+            type: textarea
+            label: Zitat-Headline
+          set_descriptor:
+            type: text
+            label: Descriptor
+            placeholder: "3 Flaschen · Kennenlernpaket"
+          set_wines:
+            type: structure
+            label: Weine im Set
+            fields:
+              wine_name:
+                type: text
+                label: Name
+              wine_price:
+                type: text
+                label: Preis
+              wine_details:
+                type: text
+                label: Details (Jahrgang, Vol.)
+              wine_description:
+                type: textarea
+                label: Beschreibung
+          set_image:
+            type: files
+            label: Bild
+            max: 1
+  sidebar:
+    width: 1/3
+    sections:
+      files:
+        type: files
+        label: Dateien

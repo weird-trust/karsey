@@ -1,5 +1,33 @@
 title: Site
 
-sections:
-  pages:
-    type: pages
+tabs:
+  site:
+    label: Seiten
+    icon: page
+    sections:
+      pages:
+        type: pages
+        layout: cards
+
+  newsletter:
+    label: Newsletter
+    icon: email
+    sections:
+      newsletter:
+        type: fields
+        fields:
+          newsletter_badge:
+            type: text
+            label: Badge
+          newsletter_headline:
+            type: textarea
+            label: Headline
+          newsletter_subtext:
+            type: textarea
+            label: Subtext
+          newsletter_button:
+            type: text
+            label: Button-Text
+          newsletter_disclaimer:
+            type: text
+            label: Disclaimer

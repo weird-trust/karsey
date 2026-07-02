@@ -1,0 +1,25 @@
+Title: X Müller Thurgau
+
+----
+
+Price: 18
+
+----
+
+Weintyp: weisswein
+
+----
+
+Jahrgang: 2023
+
+----
+
+Low-intervention: false
+
+----
+
+Wine-image: - file://5ciutkmqpied5mco
+
+----
+
+Uuid: xhmyf7l8f4utrsha

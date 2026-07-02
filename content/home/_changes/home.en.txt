@@ -1,0 +1,154 @@
+Title: Home
+
+----
+
+Headline: Rebellious. Unfiltered. Untamed.
+
+----
+
+Subline: Vineyard & Winemaking. From Vine to Barrel
+
+----
+
+Stage-image: - file://e4u1v902fi8a0cjh
+
+----
+
+Teaser-headline: Zwei Parzellen im Steigerwald. Komplett in Handarbeit. Ohne Chemie, ohne Abkürzungen — vom ersten Austrieb bis zum letzten Abstich.
+
+----
+
+Teaser-contrasts:
+
+- 
+  before: Industriell
+  after: Handarbeit
+- 
+  before: Filtriert
+  after: Unfiltriert
+- 
+  before: Zusätze
+  after: 'Pur & natürlich'
+- 
+  before: Monotonie im Glas
+  after: 'Charakter & Ecken'
+- 
+  before: ""
+  after: ""
+
+----
+
+Teaser-label: Entdecke unsere Weine →
+
+----
+
+Teaser-link: page://ap3tkgm3rnmfytto
+
+----
+
+Txt-image: - file://1mvr1cypv6cjpeao
+
+----
+
+Quote-headline: Warum sollte jeder Jahrgang gleich schmecken — wenn das Wetter es auch nicht ist?
+
+----
+
+Quote-subline: Pia & Cris — KarSey Winemaking
+
+----
+
+Txt-teaser-items:
+
+- 
+  item_image:
+    - file://ynsglxdaxdspzsif
+  item_number: "01"
+  item_headline: Im Weinberg
+  item_text: >
+    Komplett in Handarbeit. Biologische
+    Bewirtschaftung, kein synthetischer
+    Pflanzenschutz. Die Reben im Einklang
+    mit der Natur — nicht gegen sie.
+- 
+  item_image:
+    - file://ynsglxdaxdspzsif
+  item_number: "02"
+  item_headline: Im Keller
+  item_text: >
+    Maischevergoren, unfiltriert, spontan
+    vergoren. Zeit statt Technik. Sechs
+    Fässer, eine alte Korbpresse — und
+    viel Geduld.
+- 
+  item_image:
+    - file://ynsglxdaxdspzsif
+  item_number: "03"
+  item_headline: Im Glas
+  item_text: >
+    Jeder Jahrgang ist einzigartig. Wetter,
+    Boden, Vegetation — alles spiegelt
+    sich wider. Wir wollen keine Monotonie.
+    Wir wollen den echten Wein.
+
+----
+
+Zwei-teaser-items:
+
+- 
+  person_image: [ ]
+  person_name: Cris
+  person_role: Weinbauingenieur
+  person_text: >
+    Cris — Weinbauingenieur (Hochschule
+    Geisenheim). Die Kellerseite.
+    Wahrscheinlich derjenige, der die
+    Vergärung, die Fässer und die
+    Maischeprozesse verantwortet. Steht für
+    das handwerkliche Know-how im Ausbau.
+- 
+  person_image: [ ]
+  person_name: Pia
+  person_role: Gartenbauingenieurin
+  person_text: >
+    Pia — Gartenbauingenieurin (ebenfalls
+    Geisenheim). Die Weinbergseite.
+    Pflanzenkunde, Bodengesundheit,
+    Biodynamik — das fällt in ihr Feld.
+    Steht für das, was im Weinberg
+    passiert, bevor überhaupt eine Traube
+    in den Keller kommt.
+
+----
+
+Newsletter-badge: immer bestens informiert
+
+----
+
+Newsletter-headline:
+
+Neue Weine?
+Als erstes wissen.
+
+----
+
+Newsletter-subtext:
+
+Kein wöchentlicher Newsletter, kein Spam. 
+Nur eine Mail wenn etwas Neues in den Shop kommt — oder wenn etwas fast ausverkauft ist.
+
+----
+
+Newsletter-button: Eintrage
+
+----
+
+Newsletter-disclaimer: Kein Abo, jederzeit abbestellbar. Wir hassen Spam genauso wie du.
+
+----
+
+Image: 
+
+----
+
+Lock: VcdNrq1p

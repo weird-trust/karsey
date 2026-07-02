@@ -69,6 +69,28 @@
 }
 
 
+/* ─── ABC Stefan (Test Display) ────────────────────────────────────────────
+   Testweise als Alternative zu ABC Otto. Ein Schnitt (Simple);
+   Italic-Anfragen mappen auf dieselbe Datei (kein Faux-Slant).
+   ─────────────────────────────────────────────────────────────────────────── */
+
+@font-face {
+  font-family: 'ABC Stefan';
+  src: url('../fonts/ABCStefanTrial-Simple.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ABC Stefan';
+  src: url('../fonts/ABCStefanTrial-Simple.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
 /* ─── Arial Narrow (Condensed Body) ────────────────────────────────────────
    Eingebettet damit das enge Layout auch auf Nicht-Windows-Systemen stimmt.
    ─────────────────────────────────────────────────────────────────────────── */

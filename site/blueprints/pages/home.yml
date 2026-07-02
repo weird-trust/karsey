@@ -1,25 +1,146 @@
 title: Home
 
-columns:
-  main:
-    width: 2/3
+tabs:
+  stage:
+    label: Stage
+    icon: image
     sections:
       stage:
         type: fields
-        label: stage
         fields:
           headline:
             type: text
-            label: headline
+            label: Headline
           subline:
             type: text
-            label: subline
+            label: Subline
           stage_image:
             type: files
-            label: image
+            label: Bild
             max: 1
-  sidebar:
-    width: 1/3
+
+  txt_image:
+    label: Text-Bild-Teaser
+    icon: text
+    sections:
+      txt_image_teaser:
+        type: fields
+        fields:
+          teaser_headline:
+            type: text
+            label: Headline
+          teaser_contrasts:
+            type: structure
+            label: Kontraste
+            fields:
+              before:
+                type: text
+                label: Durchgestrichen
+              after:
+                type: text
+                label: Ersatz
+          teaser_label:
+            type: text
+            label: Button-Text
+          teaser_link:
+            type: link
+            label: Link
+          txt_image:
+            type: files
+            label: Bild
+            max: 1
+
+  quote:
+    label: Zitat
+    icon: quote
+    sections:
+      quote:
+        type: fields
+        fields:
+          quote_headline:
+            type: text
+            label: Zitat
+          quote_subline:
+            type: text
+            label: Quellenangabe
+
+  aufzaehlung:
+    label: Aufzählung
+    icon: list
+    sections:
+      txt_teaser:
+        type: fields
+        fields:
+          txt_teaser_items:
+            type: structure
+            label: Items
+            fields:
+              item_image:
+                type: files
+                label: Icon
+                max: 1
+              item_number:
+                type: text
+                label: Nummer
+              item_headline:
+                type: text
+                label: Überschrift
+              item_text:
+                type: textarea
+                label: Text
+
+  zwei_teaser:
+    label: Zwei Teaser
+    icon: users
+    sections:
+      zwei_teaser:
+        type: fields
+        fields:
+          zwei_teaser_items:
+            type: structure
+            label: Personen
+            max: 2
+            fields:
+              person_image:
+                type: files
+                label: Bild
+                max: 1
+              person_name:
+                type: text
+                label: Name
+              person_role:
+                type: text
+                label: Rolle
+              person_text:
+                type: textarea
+                label: Text
+
+  newsletter:
+    label: Newsletter
+    icon: email
+    sections:
+      newsletter:
+        type: fields
+        fields:
+          newsletter_badge:
+            type: text
+            label: Badge
+          newsletter_headline:
+            type: textarea
+            label: Headline
+          newsletter_subtext:
+            type: textarea
+            label: Subtext
+          newsletter_button:
+            type: text
+            label: Button-Text
+          newsletter_disclaimer:
+            type: text
+            label: Disclaimer
+
+  dateien:
+    label: Dateien
+    icon: attachment
     sections:
       files:
         type: files

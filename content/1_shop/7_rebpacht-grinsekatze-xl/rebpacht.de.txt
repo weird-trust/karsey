@@ -1,0 +1,34 @@
+Title: Rebpacht Grinsekatze XL
+
+----
+
+Price: 99
+
+----
+
+Rebpacht-badge: einmalig
+
+----
+
+Rebpacht-meta: einmalig · 5 Jahre Laufzeit
+
+----
+
+Rebpacht-features:
+
+- 
+  feature: Jährlich eine Flasche aus deiner Rebe
+- 
+  feature: Persönliches Rebpacht-Zertifikat
+- 
+  feature: Updates aus dem Weinberg per Mail
+- 
+  feature: Einladung zur Lese
+- 
+  feature: Exklusiver Hofbesuch für 2 Personen
+- 
+  feature: Namentliche Nennung auf der Website
+
+----
+
+Uuid: rcwlcqz3y9vfbcp3

@@ -68,7 +68,8 @@
 
   /* ─── Typography ───────────────────────────────────────────────────────── */
 
-  --font-display: 'ABC Otto', Georgia, 'Times New Roman', serif;
+  /* TEST: ABC Stefan statt ABC Otto — zum Zurücksetzen: 'ABC Otto', Georgia, … */
+  --font-display: 'ABC Stefan', 'ABC Otto', Georgia, 'Times New Roman', serif;
   --font-body:    'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif;
 
   --font-size-xs:   0.75rem;   /*  12px */

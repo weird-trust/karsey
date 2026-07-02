@@ -1,0 +1,25 @@
+Title: Wild Silvaner
+
+----
+
+Price: 40
+
+----
+
+Weintyp: weisswein
+
+----
+
+Jahrgang: 2023
+
+----
+
+Low-intervention: false
+
+----
+
+Wine-image: - file://dkq2xu45uei7gizv
+
+----
+
+Uuid: piiwoinqkb8bzxhz

@@ -1,0 +1,116 @@
+Title: Shop
+
+----
+
+Headline: Unsere Weine
+
+----
+
+Subline: Kleine Mengen, großer Charakter. Jede Flasche ist handgemacht, unfiltriert und spiegelt genau einen Jahrgang wider — mit allem, was dazugehört.
+
+----
+
+Stage-image: 
+
+----
+
+Rebpacht-headline: Rebpacht — ein Stück Steigerwald gehört dir
+
+----
+
+Rebpacht-subline: Pacht eine Reihe unserer Reben und werde Teil von KarSey. Du bekommst jährlich Wein aus deiner Rebe — und weißt genau, wo er herkommt.
+
+----
+
+Faq-headline: Was ihr uns immer wieder fragt
+
+----
+
+Faq-subline: Hier gibt es die meist gestellten Fragen und unsere Antworten dazu.
+
+----
+
+Faq-items:
+
+- 
+  question: Warum ist mein Wein trüb?
+  answer: >
+    Das ist kein Fehler — das ist der
+    Wein. Unsere Naturweine sind
+    unfiltriert. Die Trübung kommt von
+    lebendigen Hefen und Proteinen, die im
+    Wein verbleiben. Einfach kurz
+    stehenlassen oder direkt genießen —
+    beides funktioniert.
+- 
+  question: Wie soll ich den Wein lagern?
+  answer: …
+- 
+  question: Welcher Wein eignet sich als Einstieg?
+  answer: …
+- 
+  question: >
+    Was ist der Unterschied zwischen Pure,
+    Wild und Zisterzienser?
+  answer: …
+- 
+  question: >
+    Kann ich die Weine persönlich
+    probieren?
+  answer: …
+- 
+  question: ""
+  answer: ""
+
+----
+
+Testimonials-headline: Was unsere Kunden sagen
+
+----
+
+Testimonials-subline: 
+
+----
+
+Testimonials-items:
+
+- 
+  quote: >
+    Ich hab meiner Schwiegermutter gesagt,
+    es ist ein teurer Burgunder. Sie hat ihn
+    geliebt. Ich bereue gar nichts.
+  author: Markus K.
+  author_meta: Stammkunde seit 2022 · Nürnberg
+- 
+  quote: >
+    Ich dachte, der Wein ist kaputt. Trüb,
+    lebendig, irgendwie wild. Dann hab ich
+    einen zweiten Schluck genommen. Und noch
+    einen. Die Flasche war jedenfalls leer.
+  author: Sophie R.
+  author_meta: Erstkäuferin · München
+- 
+  quote: >
+    Mein Mann trinkt sonst nur Bier. Er hat
+    jetzt einen Lieblingswein. Ich sage
+    nicht mehr.
+  author: Julia L.
+  author_meta: Biergarten Schöngut · Bayern
+- 
+  quote: >
+    Ich hab keine Ahnung von Naturwein. Pia
+    hat mir das in fünf Minuten erklärt.
+    Jetzt hab ich leider eine Meinung zu
+    Maischevergärung und erzähl sie jedem.
+  author: Tobias H.
+  author_meta: Erstkäufer · Würzburg
+- 
+  quote: >
+    Das Bundle hab ich als Geschenk gekauft.
+    Für mich selbst. Ich bereue das nicht.
+  author: Anna W.
+  author_meta: Stammkundin · Frankfurt
+
+----
+
+Lock: VcdNrq1p

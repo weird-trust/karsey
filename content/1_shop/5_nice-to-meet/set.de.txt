@@ -1,0 +1,48 @@
+Title: Nice to meet
+
+----
+
+Price: 36
+
+----
+
+Set-headline: Der perfekte Einstieg. Ein Weißer, ein Roter, ein Prickelnder — drei Charaktere, ein Steigerwald.
+
+----
+
+Set-descriptor: 
+
+----
+
+Set-wines:
+
+- 
+  wine_name: Pure Silvaner
+  wine_price: 18€
+  wine_details: '2021, 11,5%'
+  wine_description: >
+    Einstieg in die Weißweinlinie.
+    Naturtrüb, ausschließlich im Holzfass
+    gereift.
+- 
+  wine_name: PetNat Grinsekatze Domina
+  wine_price: 15€
+  wine_details: '2023, 12,5%'
+  wine_description: >
+    Restzucker 0,0 g/L Naturtrüber
+    Perlwein, rot, spritzig, unberechenbar.
+- 
+  wine_name: X Müller Thurgau
+  wine_price: 18€
+  wine_details: "2023"
+  wine_description: >
+    Restzucker 0,0 g/L „Müller-Thurgau
+    geht auch interessant."
+
+----
+
+Set-image: - file://bh649zz06lbn1xgs
+
+----
+
+Uuid: uq6b8xbfz4hwod2t
